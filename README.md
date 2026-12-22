@@ -1,5 +1,7 @@
 # Lab 09 — OAuth 2.0 y OpenID Connect con Microsoft Entra ID
 
+[![Tests](https://github.com/Malastro/Lab_09-OAuth-2.0-OpenID-Connect/actions/workflows/tests.yml/badge.svg)](https://github.com/Malastro/Lab_09-OAuth-2.0-OpenID-Connect/actions/workflows/tests.yml)
+
 Aplicación web de autenticación federada desarrollada con Python y Flask, integrada con Microsoft Entra ID y Microsoft Graph.
 
 ## 1. Descripción del proyecto
