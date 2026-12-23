@@ -4,6 +4,13 @@
 
 Aplicación web de autenticación federada desarrollada con Python y Flask, integrada con Microsoft Entra ID y Microsoft Graph.
 
+## Resumen
+
+- **Problema:** Una aplicación web necesita identificar a sus usuarios sin guardar sus contraseñas.
+- **Solución:** Portal en Python y Flask que delega el inicio de sesión en Microsoft Entra ID con OpenID Connect, OAuth 2.0 y PKCE.
+- **Resultado:** Dos usuarios iniciaron sesión y vieron su propio perfil. Microsoft Graph rechazó con un error 403 una consulta sin permiso. Los 70 tests automatizados pasan.
+- **Límites:** Funciona en local y guarda los flujos en memoria. No está preparado para producción.
+
 ## 1. Descripción del proyecto
 
 Este laboratorio toma como referencia el capítulo 3 de la primera temporada de *La que se avecina*, «Azulejos, un polígrafo y un paquete por correo».
