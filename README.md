@@ -15,7 +15,7 @@ Aplicación web de autenticación federada desarrollada con Python y Flask, inte
 
 Este laboratorio toma como referencia el capítulo 3 de la primera temporada de *La que se avecina*, «Azulejos, un polígrafo y un paquete por correo».
 
-En este episodio, Joaquín espera en el aeropuerto a una chica con la que ha iniciado una relación por Internet. Sin embargo, después de que Sergio y Eric le hagan creer que probablemente será poco atractiva, Joaquín decide marcharse y deja a su hermano Sergio esperándola. Cuando la chica aparece y resulta ser muy atractiva, Sergio no tarda en hacerse pasar por Joaquín para intentar conquistarla.
+En este episodio, Joaquín espera en el aeropuerto a una chica que ha conocido por Internet, pero decide marcharse y deja allí a su hermano Sergio. Cuando ella llega, Sergio se hace pasar por Joaquín.
 
 La situación plantea un problema habitual en seguridad informática: la suplantación de identidad. Sergio consigue presentarse ante otra persona utilizando una identidad que no le pertenece, aprovechándose de que nadie comprueba realmente quién está al otro lado.
 
